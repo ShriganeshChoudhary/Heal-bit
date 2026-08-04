@@ -33,7 +33,7 @@ approve hospitals and oversee the whole network.
 ## 2. Clone the repository
 
 ```bash
-git clone https://github.com/KartikBawake/Heal-bit.git
+git clone https://github.com/ShriganeshChoudhary/Heal-bit.git
 cd Heal-bit
 ```
 
